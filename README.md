@@ -1,24 +1,17 @@
-# Robert Bradley
-
-I build Windows utilities, developer tools, and customer-support apps.
-
 ## Windows apps
 
-- **[Index](https://github.com/robertbradley-oss/index-releases)** puts eight apps on a wheel. Tap a shortcut to pick an app, or hold the shortcut and point to launch on release. [Download for Windows](https://github.com/robertbradley-oss/index-releases#readme).
-- **[Neatly](https://github.com/robertbradley-oss/neatly-releases)** previews file moves, compares duplicate copies, and lets you undo changes from history. [Download for Windows](https://github.com/robertbradley-oss/neatly-releases/releases/latest).
+**[Download Index](https://github.com/robertbradley-oss/index-releases/releases/latest)** · Hold a shortcut, point to one of eight apps on the wheel, and release to open it.
+
+**[Download Neatly](https://github.com/robertbradley-oss/neatly-releases/releases/latest)** · Preview file moves, compare duplicate copies, and undo a folder cleanup.
+
+*Unsigned x64 installers · Index requires Windows 11 24H2 or newer. Neatly supports Windows 10 1809 and newer.*
 
 ## Customer support
 
-**[RepStack](https://repstack.reviews)** helps support teams collect reviews, track follow-ups, and prepare pay-period reports.
+I built **[RepStack](https://repstack.reviews/)** to help support reps follow up on promised reviews, find mentions of their work, and prepare pay-period reports.
 
 ## Developer tools
 
-- **[AgentReceipt](https://github.com/robertbradley-oss/agentreceipt)** records activity, changed files, and verification results from coding agents. Available as a CLI and a GitHub Action in pre-alpha.
-- **[WALnut](https://github.com/robertbradley-oss/WALnut)** is a Rust key-value database with a visual inspector for B+ tree splits, write-ahead logging, and crash recovery. [Explore the inspector](https://robertbradley-oss.github.io/WALnut/).
-- **[Taskwright](https://github.com/robertbradley-oss/taskwright)** runs local evaluations of customer-support AI agents. [Explore the demo](https://robertbradley-oss.github.io/taskwright/).
-- **[Skills and Agents](https://github.com/robertbradley-oss/skills)** collects Codex skills and GitHub Copilot agents for planning, development, reviews, and handoffs.
-- **[Clean Handoff](https://github.com/robertbradley-oss/clean-handoff)** summarizes decisions, changes, and remaining work for a new Codex session.
-
-## Stack
-
-Rust, C#, .NET, WPF, Python, TypeScript, JavaScript, Node.js, React, Next.js, Supabase, Vercel, GitHub Actions, Codex.
+- **[WALnut](https://github.com/robertbradley-oss/WALnut)** is a small database I wrote in Rust. [Replay a crash](https://robertbradley-oss.github.io/WALnut/#crash-lab) to see which writes survived and why.
+- **[AgentReceipt](https://github.com/robertbradley-oss/agentreceipt)** records the files a coding agent changed and the checks it ran. [See a sample receipt](https://github.com/robertbradley-oss/agentreceipt/blob/main/demo/receipt-draft.json) (pre-alpha).
+- **[Codex skills and Copilot agents](https://github.com/robertbradley-oss/skills)** help reproduce bugs, verify releases, and hand work to the next session.
