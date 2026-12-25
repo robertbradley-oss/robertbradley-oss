@@ -1,4 +1,4 @@
-## [Out of Bounds](https://github.com/robertbradley-oss/out-of-bounds#readme)
+## [Out of Bounds](https://github.com/robertbradley-oss/out-of-bounds#readme) 🚀
 
 Drag a second browser window up to the pier and a stranded astronaut will step into it.
 
